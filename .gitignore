@@ -1,0 +1,6 @@
+/vendor/
+composer.phar
+.phpunit.result.cache
+/.vscode/
+/.idea/
+.DS_Store
